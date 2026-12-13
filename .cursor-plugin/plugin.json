@@ -1,0 +1,15 @@
+{
+  "name": "social-media-studio",
+  "displayName": "Social media studio",
+  "version": "1.0.0",
+  "description": "Schedule and publish posts on X, LinkedIn, Instagram, Facebook, TikTok, YouTube, Threads, Pinterest, Bluesky and more from Cursor, with drafts, media, the unified inbox and analytics, through Social media studio's hosted MCP server.",
+  "author": {
+    "name": "Social media studio",
+    "email": "support@so-me.studio"
+  },
+  "homepage": "https://so-me.studio",
+  "repository": "https://github.com/7t1-studio/social-media-studio-cursor-plugin",
+  "license": "MIT",
+  "keywords": ["social-media", "scheduling", "publishing", "mcp", "marketing", "linkedin", "instagram", "twitter", "tiktok", "analytics"],
+  "logo": "assets/logo.svg"
+}
