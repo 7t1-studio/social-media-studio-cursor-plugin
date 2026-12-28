@@ -53,5 +53,5 @@ publishing like a deploy: confirm first.
 ## Limits
 
 - Tool calls use MCP credits from the user's plan; `get_mcp_usage` shows what is left.
-- The free plan connects one social account and allows a few posts in total. When a tool
-  says a limit is reached, tell the user what the message says and stop.
+- The plan limits accounts, posts and credits. When a tool says a limit is reached, tell the
+  user what the message says and stop.
