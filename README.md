@@ -41,8 +41,8 @@ Keep the key out of any `mcp.json` you commit to a repository.
 
 ## What you need
 
-- A Social media studio account. The free plan includes the MCP server (one social account
-  and a few posts); paid plans raise the limits. Tool calls use MCP credits from the plan.
+- A Social media studio account on a paid plan; a new workspace can start with a 7-day trial.
+  Tool calls use MCP credits from the plan.
 - At least one social account connected in Social media studio.
 
 ## Example prompts
