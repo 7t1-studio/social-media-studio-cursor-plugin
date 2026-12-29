@@ -1,7 +1,7 @@
 {
   "mcpServers": {
     "social-media-studio": {
-      "url": "https://api.so-me.studio/mcp"
+      "url": "https://api.so-me.studio/mcp/assistant"
     }
   }
 }

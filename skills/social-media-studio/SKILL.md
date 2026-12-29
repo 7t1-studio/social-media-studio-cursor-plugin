@@ -46,12 +46,14 @@ publishing like a deploy: confirm first.
 - `list_posts`, `get_post` and `get_calendar_posts` show what is scheduled, published or
   failed. A failed post carries the reason; relay it and offer `retry_post` only after the
   cause is fixed.
-- `get_analytics_summary`, `get_platform_analytics` and `get_post_analytics` read metrics.
+- `get_analytics_overview` (the whole workspace), `get_account_analytics` (one account),
+  `get_top_posts` and `get_post_analytics` read metrics.
 - `list_conversations`, `get_messages` and `reply_to_conversation` work with the unified
   inbox. Ask before sending a reply.
 
 ## Limits
 
-- Tool calls use MCP credits from the user's plan; `get_mcp_usage` shows what is left.
+- Tool calls use MCP credits from the user's plan. The user sees what is left under
+  **AI agents / MCP** in the app.
 - The plan limits accounts, posts and credits. When a tool says a limit is reached, tell the
   user what the message says and stop.
