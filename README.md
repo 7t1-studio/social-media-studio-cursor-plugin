@@ -8,7 +8,8 @@ editor.
 The plugin adds two things:
 
 - **MCP server** (`mcp.json`): Social media studio's hosted server,
-  `https://api.so-me.studio/mcp` (Streamable HTTP, OAuth 2.1 with PKCE).
+  `https://api.so-me.studio/mcp/assistant` (Streamable HTTP, OAuth 2.1 with PKCE), with 79 tools for
+  posts, drafts, media, approvals, analytics, the inbox and comments.
 - **Skill** (`skills/social-media-studio/SKILL.md`): tells the agent how to use the tools
   safely: list accounts first, ask before publishing, check media before posting.
 
@@ -30,7 +31,7 @@ a plan with API access), add the server to `~/.cursor/mcp.json` yourself:
 {
   "mcpServers": {
     "social-media-studio": {
-      "url": "https://api.so-me.studio/mcp",
+      "url": "https://api.so-me.studio/mcp/assistant",
       "headers": { "X-API-Key": "sk_live_your_key" }
     }
   }
